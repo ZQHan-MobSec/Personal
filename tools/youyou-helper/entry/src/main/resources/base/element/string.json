@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "红包到账语音提醒模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "开启红包语音提醒并调节提示音量"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "小悠助手"
+    },
+    {
+      "name": "bluetooth_reason",
+      "value": "用于读取本机已配对的蓝牙设备名称和地址。"
+    },
+    {
+      "name": "subscribe_notification_reason",
+      "value": "用于将本机通知同步到已配对的穿戴设备。"
+    },
+    {
+      "name": "WearableNotificationExt_desc",
+      "value": "接收本机通知并同步到穿戴设备"
+    },
+    {
+      "name": "WearableNotificationExt_label",
+      "value": "穿戴通知订阅"
+    }
+  ]
+}

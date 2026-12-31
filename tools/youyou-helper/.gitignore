@@ -1,0 +1,48 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# macOS
+.DS_Store
+
+# DevEco / IDE
+.deveco/
+.idea/
+
+# Build outputs
+*.hap
+*.app
+*.hsp
+
+# Local signing material
+.sign/
+*.p12
+*.p7b
+*.cer
+*.pem
+*.csr
+*.p7s
+
+# Tokens, passwords, and key files
+*.key
+*.jks
+*.keystore
+*.pfx
+.env
+.env.*
+id_rsa
+id_ed25519
+*token*
+*password*
+*passwd*
+*secret*
+*credentials*

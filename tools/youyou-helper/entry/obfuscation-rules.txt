@@ -1,0 +1,2 @@
+# Disable extra obfuscation rules for the debug demo.
+-disable-obfuscation
